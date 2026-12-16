@@ -16,9 +16,9 @@ MODE D'EMPLOI DU MODÈLE : supprimez ce bloc quand votre README est rempli.
 
 # Titre de votre projet
 
-**Équipe :** Prénom Nom, Prénom Nom · Statistiques exploratoires · *date*
+**Équipe :** Valentin Clémençon · Statistiques exploratoires · 16 et 17 décembre 2026
 
-**Jeu de données :** *nom du jeu* ([fiche](catalogue/nom_du_jeu/FICHE.md))
+**Jeu de données :** `centrales` — Centrales électriques du monde, World Resources Institute ([fiche](catalogue/centrales/FICHE.md))
 
 ## Question
 
@@ -31,8 +31,8 @@ MODE D'EMPLOI DU MODÈLE : supprimez ce bloc quand votre README est rempli.
 ## Reproduire l'analyse
 
 ```bash
-git clone https://github.com/<pseudo>/stats-exploratoires-nom1-nom2.git
-cd stats-exploratoires-nom1-nom2
+git clone https://github.com/ValentinClemencon/stats-exploratoires-CLEMENCON.git
+cd stats-exploratoires-CLEMENCON
 pip install -r requirements.txt
 jupyter lab notebooks/analyse.ipynb
 ```
@@ -66,5 +66,5 @@ Puis, dans Jupyter : *Noyau → Redémarrer et tout exécuter*.
 
 ## Sources
 
-- Données : *la citation donnée en bas de la fiche du jeu*
+- Données : Global Energy Observatory, Google, KTH Royal Institute of Technology in Stockholm, Enipedia, World Resources Institute. *Global Power Plant Database*, 2021. https://github.com/wri/global-power-plant-database. Licence CC BY 4.0.
 - Code repris d'un site ou d'un tutoriel : *lien, et partie du notebook concernée*
