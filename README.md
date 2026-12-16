@@ -14,7 +14,7 @@ MODE D'EMPLOI DU MODÈLE : supprimez ce bloc quand votre README est rempli.
    Les figures à montrer ici s'enregistrent dans figures/ avec sauver_figure(fig, "nom") dans le notebook.
 -->
 
-# Titre de votre projet
+# Les centrales électriques du monde : puissance, âge et combustible
 
 **Équipe :** Valentin Clémençon · Statistiques exploratoires · 16 et 17 décembre 2026
 
@@ -22,11 +22,17 @@ MODE D'EMPLOI DU MODÈLE : supprimez ce bloc quand votre README est rempli.
 
 ## Question
 
-*En deux ou trois phrases : ce que vous avez voulu savoir, et vos questions de départ.*
+*À compléter : en une ou deux phrases, ce que tu as voulu savoir.*
+
+Questions de départ :
+
+1. La puissance installée (MW) d’une centrale dépend-elle de son combustible principal ?
+2. La puissance installée (MW) d’une centrale diminue-t-elle avec son année de mise en service ?
+3. La répartition des combustibles diffère-t-elle entre l’Europe, les Amériques et l’Asie ?
 
 ## Jeu de données
 
-*Une ou deux phrases : source, licence, ce que représente une ligne, combien de lignes vous avez gardées après la préparation.*
+*Global Power Plant Database* du World Resources Institute (2021), sous licence CC BY 4.0. Une ligne = une centrale électrique. Le fichier en compte 34 936 ; après la préparation, il en reste 34 799 (2 centrales de l’Antarctique, sans région, et 135 installations de stockage, hors champ, ont été retirées). L’année de mise en service n’est connue que pour 17 342 centrales.
 
 ## Reproduire l'analyse
 
@@ -47,7 +53,7 @@ Puis, dans Jupyter : *Noyau → Redémarrer et tout exécuter*.
 2. 
 3. 
 
-![Titre de la figure](figures/nom_de_la_figure.png)
+![Puissance installée des centrales selon le combustible principal](figures/puissance_par_combustible.png)
 
 *Lecture de la figure.*
 
@@ -58,7 +64,7 @@ Puis, dans Jupyter : *Noyau → Redémarrer et tout exécuter*.
 
 ## Répartition du travail
 
-*En équipe : qui a fait quoi (parties du notebook, README, relecture). Chacun doit pouvoir expliquer tout le notebook.*
+Projet réalisé seul par Valentin Clémençon.
 
 ## Usage de l'IA
 
