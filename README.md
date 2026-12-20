@@ -1,28 +1,10 @@
-<!--
-MODE D'EMPLOI DU MODÈLE : supprimez ce bloc quand votre README est rempli.
-
-1. Sur la page GitHub du modèle, cliquez sur « Use this template » puis « Create a new repository ».
-   Nom : stats-exploratoires-nom1-nom2 (vos deux noms de famille ; un seul si vous êtes seul).
-   Visibilité : Public. Une seule personne de l'équipe crée le dépôt.
-2. En équipe : Settings > Collaborators > Add people, et invitez votre binôme. Chacun fait des commits.
-3. Envoyez le lien du dépôt par le formulaire du cours, avec vos noms, votre jeu et vos questions.
-4. Récupérez le dépôt sur votre ordinateur (git clone, GitHub Desktop, ou « Code > Download ZIP »),
-   installez les bibliothèques (pip install -r requirements.txt) et ouvrez notebooks/analyse.ipynb.
-   Sur Google Colab : ouvrez le notebook depuis GitHub, puis exécutez dans une première cellule
-   !git clone <lien de votre dépôt> et %cd <nom du dépôt>/notebooks ; supprimez cette cellule à la fin.
-5. Un commit à la fin de chaque partie. Remplissez ce README à la fin du jour 2.
-   Les figures à montrer ici s'enregistrent dans figures/ avec sauver_figure(fig, "nom") dans le notebook.
--->
-
 # Les centrales électriques du monde : puissance, âge et combustible
 
-**Équipe :** Valentin Clémençon · Statistiques exploratoires · 16 et 17 décembre 2026
+**Équipe :** Valentin Clémençon · Statistiques exploratoires · décembre 2026
 
 **Jeu de données :** `centrales` — Centrales électriques du monde, World Resources Institute ([fiche](catalogue/centrales/FICHE.md))
 
 ## Question
-
-*À compléter : en une ou deux phrases, ce que tu as voulu savoir.*
 
 Questions de départ :
 
@@ -47,20 +29,20 @@ Puis, dans Jupyter : *Noyau → Redémarrer et tout exécuter*.
 
 ## Résultats clés
 
-*3 résultats, chacun avec son chiffre. Une figure, suivie d'une phrase de lecture.*
-
-1. 
-2. 
-3. 
+1. **La puissance dépend fortement du combustible** : médiane de 5,8 MW pour le solaire contre 1 888 MW pour le nucléaire ; ANOVA de Welch p < 0,001, η² = 0,378 (effet fort).
+2. **Les centrales récentes sont plus petites, mais c'est un effet de composition** : ρ = −0,26 (p < 0,001), un lien faible qui disparaît presque à l'intérieur de chaque combustible (0,02 pour le solaire) ; la part du solaire et de l'éolien dans les mises en service passe de 0 % à 68,1 %.
+3. **Les profils de combustibles diffèrent selon la région** : le charbon représente 17,9 % des centrales en Asie contre 3,9 % en Europe ; khi-deux p < 0,001, V de Cramér = 0,278 (effet moyen).
 
 ![Puissance installée des centrales selon le combustible principal](figures/puissance_par_combustible.png)
 
-*Lecture de la figure.*
+*Lecture :* Le groupe le plus haut est le nucléaire, avec une médiane à 1 888 MW, le deuxième étant le charbon à 600 MW, soit environ 3 fois plus. Les groupes se chevauchent beaucoup pour les plus petites énergies.
 
 ## Limites
 
-- 
-- 
+- L'année de mise en service manque pour environ 3/4 des centrales d'Europe et d'Asie : les résultats sur l'année portent majoritairement sur les centrales des États-Unis.
+- La base ne recense pas toutes les centrales du monde, et certaines régions sont dominées par quelques pays.
+- On compte des centrales et non de la puissance : une petite centrale solaire pèse autant qu'une très grosse centrale au charbon.
+- Les tests montrent des associations, pas des causes.
 
 ## Répartition du travail
 
@@ -68,9 +50,9 @@ Projet réalisé seul par Valentin Clémençon.
 
 ## Usage de l'IA
 
-*Outils utilisés (ChatGPT, Claude, Copilot…), ce que vous leur avez demandé, pour quelle partie, et ce que vous avez gardé ou modifié. Si vous n'en avez pas utilisé, écrivez-le.*
+Le code est repris d'un assistant IA (Claude).Il a écrit le code des analyses, en l'adaptant au modèle du cours, ainsi que la partie 0 (présentation des données). Les interprétations sont elles en revanche réalisé à 100% par moi. J'ai demandé par moment quelques explications concernant différents tests supplémentaires afin d'apporter de meilleurs analyses. 
 
 ## Sources
 
 - Données : Global Energy Observatory, Google, KTH Royal Institute of Technology in Stockholm, Enipedia, World Resources Institute. *Global Power Plant Database*, 2021. https://github.com/wri/global-power-plant-database. Licence CC BY 4.0.
-- Code repris d'un site ou d'un tutoriel : *lien, et partie du notebook concernée*
+- Code repris d'un site ou d'un tutoriel : aucun. La structure du notebook et les squelettes de code viennent du modèle du cours ; l'aide de l'assistant IA est détaillée dans la rubrique « Usage de l'IA ».
